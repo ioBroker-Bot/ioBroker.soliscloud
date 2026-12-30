@@ -132,7 +132,11 @@
       "Solis",
       "soliscloud"
     ],
-    "license": "MIT",
+    "tier": 3,
+    "licenseInformation": {
+      "license": "MIT",
+      "type": "free"
+    },
     "platform": "Javascript/Node.js",
     "main": "build/main.js",
     "icon": "solis.png",
@@ -158,7 +162,6 @@
     ]
   },
   "native": {},
-  "i18n": true,
   "encryptedNative": [
     "apiKey"
   ],
